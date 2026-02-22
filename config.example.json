@@ -1,0 +1,7 @@
+{
+  "app_id": "你的飞书应用 App ID",
+  "app_secret": "你的飞书应用 App Secret",
+  "refresh_token": "OAuth 授权后获取的 refresh_token（有效期 30 天）",
+  "wiki_space_id": "知识库 space_id",
+  "wiki_parent_node": "AI资讯 节点的 node_token"
+}
